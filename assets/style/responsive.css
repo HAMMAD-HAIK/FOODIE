@@ -1,0 +1,121 @@
+@media screen and (max-width:767px) {
+    .side-bar {
+        display: block;
+    }
+
+    .btn {
+        display: none;
+    }
+
+    .nav-bar {
+        display: none;
+    }
+
+    .hero-col {
+        width: 100%;
+    }
+
+    .hero-row {
+        flex-direction: column;
+        row-gap: 60px;
+    }
+
+    .hero-content-end {
+        flex-direction: column;
+        row-gap: 50px;
+    }
+
+    .service-head h4 {
+        font-size: 15px;
+    }
+
+    .service-head h2 {
+        font-size: 35px;
+    }
+
+    .service-main {
+        flex-direction: column;
+    }
+
+    .service-col {
+        width: 350px;
+    }
+
+    .menu-card {
+        width: 100%;
+    }
+
+    .card {
+        flex-direction: column;
+    }
+
+    .menu-head h4 {
+        font-size: 15px;
+    }
+
+    .menu-head h2 {
+        font-size: 35px;
+    }
+
+    .review-col {
+        width: 100%;
+    }
+
+    .review-content {
+        flex-direction: column;
+        row-gap: 70px;
+    }
+
+    .review-right h4 {
+        font-size: 20px;
+        padding: 0;
+    }
+
+    .app-col-one {
+        width: 100%;
+    }
+
+    .app-col-two {
+        width: 100%;
+    }
+
+    .app-col-two h4 {
+        font-size: 15px;
+    }
+
+    .app-col-two h2 {
+        font-size: 42px;
+    }
+
+    .app-content {
+        flex-direction: column;
+        padding: 27px;
+        row-gap: 20px;
+    }
+
+    .email {
+        width: 100%;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    .subscribe-content h2 {
+        font-size: 40px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        row-gap: 40px;
+    }
+
+    .foodie-left-col {
+        width: 100%;
+    }
+
+    .foodie-right-col {
+        width: 100%;
+        flex-direction: column;
+    }
+}
